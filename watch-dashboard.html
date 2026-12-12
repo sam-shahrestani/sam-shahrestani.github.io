@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" data-slop-level="3">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>watch-dashboard — See the time from every perspective</title>
+  <meta name="description" content="Here at watch-dashboard, we have a lot of watches — so you can see the time from different perspectives and get a really comprehensive understanding of the time." />
+  <meta name="theme-color" content="#030712" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sam-shahrestani.github.io/watch-dashboard.html" />
+  <meta property="og:title" content="watch-dashboard — See the time from every perspective" />
+  <meta property="og:description" content="1,440+ live watches. Every perspective. One comprehensive understanding of the time." />
+  <meta property="og:image" content="https://sam-shahrestani.github.io/watch-dashboard-assets/img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="watch-dashboard: a grid of sixteen live watches beside the headline “See the time from every perspective”" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="watch-dashboard-assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="watch-dashboard-assets/css/slopstrap.css" />
+  <link rel="stylesheet" href="watch-dashboard-assets/css/watch-dashboard.css" />
+</head>
+<body class="slop-body slop-grid-bg">
+  <div class="slop-orb-layer" aria-hidden="true">
+    <div class="slop-orb slop-orb-purple"></div>
+    <div class="slop-orb slop-orb-cyan"></div>
+    <div class="slop-orb slop-orb-pink"></div>
+    <div class="slop-orb slop-orb-emerald"></div>
+  </div>
+
+  <div class="wd-announce slop-content-layer">
+    <span>🎉 watch-dashboard 14.2 is here: 24 new watches, now with even more watch.</span>
+    <a href="#changelog">See what’s new →</a>
+  </div>
+
+  <header class="slop-navbar">
+    <div class="slop-container wd-wide slop-navbar-inner">
+      <a class="slop-brand" href="#top"><span class="wd-brand-watch" id="wd-brand-watch"></span>watch-dashboard <span class="slop-badge slop-badge-ai">v14.2</span></a>
+      <ul class="slop-nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#dashboard">Watches</a></li>
+        <li><a href="#ask">AI</a></li>
+        <li><a href="#growth">Growth</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#changelog">Changelog</a></li>
+      </ul>
+      <div class="wd-nav-right">
+        <span class="slop-status"><span class="slop-dot slop-dot-green"></span><span><span data-wd-bind="fleet">1,440</span> watches operational</span></span>
+        <a class="slop-status wd-watchlist-pill" href="#dashboard" data-wd-watchlist-link><span>⭐ Watchlist (<span data-wd-bind="watchlist">0</span>)</span></a>
+        <a class="slop-btn slop-btn-primary slop-btn-sm" href="#pricing">Get more watches</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="slop-content-layer">
+    <!-- ============================== HERO ============================== -->
+    <section class="slop-section wd-hero slop-center" id="top">
+      <div class="slop-container">
+        <a class="slop-pill slop-pill-shimmer" href="#changelog"><span class="slop-dot slop-dot-green"></span> ✨ New: 24 more watches — now live →</a>
+        <h1 class="slop-h1"><span class="slop-text-gradient">See the time from every</span> <span class="slop-serif-emphasis slop-text-gradient-hot">perspective</span> ⌚</h1>
+        <p class="slop-lead">Here at watch-dashboard, we have a lot of watches — so you can see the time from different perspectives and get a really comprehensive understanding of the time.</p>
+        <div class="slop-row-center wd-hero-ctas">
+          <a class="slop-btn slop-btn-primary slop-btn-lg" href="#dashboard">✨ Start watching — it’s free</a>
+          <a class="slop-btn slop-btn-ghost slop-btn-lg" href="#dashboard"><span>View all <span data-wd-bind="fleet">1,440</span> watches →</span></a>
+        </div>
+        <div class="slop-row-center wd-hero-micro"><span>No credit card required</span><span>Unlimited perspectives</span><span>Every watch live</span></div>
+        <div class="wd-orbit" id="wd-orbit" role="group" aria-label="A selection of watches orbiting our flagship watch">
+          <div class="wd-orbit-glow"></div>
+          <div class="wd-orbit-core"></div>
+          <span class="wd-orbit-label slop-status"><span class="slop-dot slop-dot-purple"></span><span>Showing 17 of <span data-wd-bind="fleet">1,440</span> watches</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== LOGOS ============================== -->
+    <section class="slop-section-sm">
+      <div class="slop-container">
+        <p class="wd-logos-title">Trusted by 50,000+ teams who need to know the time</p>
+        <div class="slop-marquee" aria-label="Customer logos">
+          <div class="slop-marquee-track">
+            <span class="slop-marquee-logo" style="letter-spacing:.12em"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 12.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>TICKWISE</span></span>
+            <span class="slop-marquee-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 5v10l-8 5-8-5V7z" fill="currentColor"/></svg><span>Quartzly</span></span>
+            <span class="slop-marquee-logo" style="font-weight:800;letter-spacing:-.04em"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12m-1 0a1 1 0 1 1 2 0a3 3 0 1 1 -6 0a5 5 0 1 1 10 0a7 7 0 1 1 -14 0" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>mainspring.ai</span></span>
+            <span class="slop-marquee-logo" style="letter-spacing:.14em;font-size:.95rem"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="2 2"/></svg><span>BEZELBASE</span></span>
+            <span class="slop-marquee-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12V4M12 12l6 4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/></svg><span>Handstack</span></span>
+            <span class="slop-marquee-logo" style="font-style:italic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15a9 9 0 0 1 18 0" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 15l5-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Dialforge</span></span>
+            <span class="slop-marquee-logo" style="letter-spacing:.1em"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="4" height="18" rx="2" fill="currentColor"/><rect x="16" y="3" width="4" height="18" rx="2" fill="currentColor"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg><span>LUGWORK</span></span>
+            <span class="slop-marquee-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4" fill="none" stroke="currentColor" stroke-width="2" transform="rotate(-30 12 12)"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg><span>Tourbillion</span></span>
+            <span class="slop-marquee-logo" style="font-weight:800"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18l2-10 4 4 3-6 3 6 4-4 2 10z" fill="currentColor"/></svg><span>Crownstack</span></span>
+            <span class="slop-marquee-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>HOROLOGIX</span></span>
+            <span class="slop-marquee-logo" aria-hidden="true" style="letter-spacing:.12em"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 12.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>TICKWISE</span></span>
+            <span class="slop-marquee-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l8 5v10l-8 5-8-5V7z" fill="currentColor"/></svg><span>Quartzly</span></span>
+            <span class="slop-marquee-logo" aria-hidden="true" style="font-weight:800;letter-spacing:-.04em"><svg viewBox="0 0 24 24"><path d="M12 12m-1 0a1 1 0 1 1 2 0a3 3 0 1 1 -6 0a5 5 0 1 1 10 0a7 7 0 1 1 -14 0" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>mainspring.ai</span></span>
+            <span class="slop-marquee-logo" aria-hidden="true" style="letter-spacing:.14em;font-size:.95rem"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="2 2"/></svg><span>BEZELBASE</span></span>
+            <span class="slop-marquee-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 12V4M12 12l6 4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/></svg><span>Handstack</span></span>
+            <span class="slop-marquee-logo" aria-hidden="true" style="font-style:italic"><svg viewBox="0 0 24 24"><path d="M3 15a9 9 0 0 1 18 0" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 15l5-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Dialforge</span></span>
+            <span class="slop-marquee-logo" aria-hidden="true" style="letter-spacing:.1em"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="4" height="18" rx="2" fill="currentColor"/><rect x="16" y="3" width="4" height="18" rx="2" fill="currentColor"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg><span>LUGWORK</span></span>
+            <span class="slop-marquee-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="4" fill="none" stroke="currentColor" stroke-width="2" transform="rotate(-30 12 12)"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg><span>Tourbillion</span></span>
+            <span class="slop-marquee-logo" aria-hidden="true" style="font-weight:800"><svg viewBox="0 0 24 24"><path d="M3 18l2-10 4 4 3-6 3 6 4-4 2 10z" fill="currentColor"/></svg><span>Crownstack</span></span>
+            <span class="slop-marquee-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>HOROLOGIX</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== STATS ============================== -->
+    <section class="slop-section-sm">
+      <div class="slop-container slop-grid-4">
+        <div class="slop-card slop-stat-card slop-border-l-purple">
+          <div class="slop-stat-value" data-wd-bind="fleet" data-wd-roll>1,440</div>
+          <div class="slop-stat-label">Live watches (and counting)</div>
+          <span class="slop-stat-delta">↑ 24 this sprint</span>
+        </div>
+        <div class="slop-card slop-stat-card slop-border-l-cyan">
+          <div class="slop-stat-value" data-wd-bind="hands" data-wd-roll>3,000</div>
+          <div class="slop-stat-label">Hands in motion</div>
+          <span class="slop-stat-delta">↑ 9% QoQ</span>
+        </div>
+        <div class="slop-card slop-stat-card slop-border-l-emerald">
+          <div class="slop-stat-value" data-slop-count="99.99%">99.99%</div>
+          <div class="slop-stat-label">Watch uptime</div>
+          <span class="slop-stat-delta">↑ 0.01 pts</span>
+        </div>
+        <div class="slop-card slop-stat-card slop-border-l-pink">
+          <div class="slop-stat-value" data-wd-bind="ticks" data-wd-roll>100,000,000</div>
+          <div class="slop-stat-label">Ticks delivered today</div>
+          <span class="slop-stat-delta">↑ every second</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROBLEM / FEATURES ============================== -->
+    <section class="slop-section" id="features">
+      <div class="slop-container">
+        <div class="slop-center" style="max-width:48rem">
+          <span class="slop-pill">🤔 The problem</span>
+          <h2 class="slop-h2">Still relying on just <span class="slop-serif-emphasis slop-text-gradient-hot">one</span> watch?</h2>
+          <p class="slop-lead">Legacy timekeeping gives you one perspective on the time. One dial. One set of hands. One opinion. In 2026, that’s simply not enough.</p>
+        </div>
+        <div class="slop-prose slop-mt-3" style="max-width:52rem;margin-left:auto;margin-right:auto">
+          <p>In today’s rapidly evolving temporal landscape, modern teams don’t suffer from a shortage of time — they suffer from a shortage of watches. Here’s the thing: the time isn’t just a number on a dial; it’s a living tapestry of perspectives, quietly unfolding across every watch at once. We don’t just show you the time — we orchestrate a comprehensive, multi-watch understanding of it.</p>
+          <p>That’s not a clock upgrade. That’s a fundamental rethinking of how ambitious organisations look at watches. From analog to digital, from sundials to smartwatches, our platform serves as a testament to one simple truth: <strong>the more watches you have, the more comprehensive the time becomes.</strong> No single point of view. No single watch. Just watches, quietly delivered at scale.</p>
+        </div>
+        <div class="slop-grid-3 slop-mt-4">
+          <article class="slop-card slop-border-l-purple">
+            <div class="slop-icon-box">⌚</div>
+            <h3 class="slop-h3">Massively multi-watch</h3>
+            <p class="slop-muted">Why settle for one watch when you could have <span data-wd-bind="fleet">1,440</span>? Our platform delivers watches at scale, so there’s always another watch to look at.</p>
+          </article>
+          <article class="slop-card slop-border-l-cyan">
+            <div class="slop-icon-box slop-icon-cyan">🔭</div>
+            <h3 class="slop-h3">Every perspective, all at once</h3>
+            <p class="slop-muted">Each watch offers its own unique perspective on the time. Together they form a comprehensive, 360° understanding of the time.</p>
+          </article>
+          <article class="slop-card slop-border-l-emerald">
+            <div class="slop-icon-box slop-icon-emerald">⚡</div>
+            <h3 class="slop-h3">Live, all the time</h3>
+            <p class="slop-muted">Every hand on watch-dashboard is live and ticking, 24/7, with 99.99% watch uptime across every tick region.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FEATURED BENTO ============================== -->
+    <section class="slop-section" id="featured">
+      <div class="slop-container">
+        <div class="slop-center" style="max-width:46rem">
+          <span class="slop-pill slop-pill-shimmer">📸 Studio collection</span>
+          <h2 class="slop-h2">Featured watches, <span class="slop-serif-emphasis slop-text-gradient">lovingly</span> curated</h2>
+          <p class="slop-lead">Hand-picked by our watch team from a fleet of <span data-wd-bind="fleet">1,440</span>. Photographed, rendered, or carefully drawn — and every single one is live.</p>
+        </div>
+        <div class="slop-bento wd-bento slop-mt-3">
+          <article class="slop-card slop-bento-7 slop-card-beam">
+            <div class="wd-feature-stage is-photo" data-wd-feature="studio"></div>
+            <div class="slop-row-between">
+              <div><h3 class="slop-h3" data-wd-feature-name>Flagship</h3><div class="wd-code" data-wd-feature-code></div></div>
+              <div class="wd-feature-meta"><span class="slop-badge slop-badge-popular">Flagship</span><span class="slop-badge slop-badge-cyan">JPG</span></div>
+            </div>
+            <p class="slop-muted" style="margin:0">Our flagship perspective. Photographed in our studio, live on your dashboard.</p>
+          </article>
+          <article class="slop-card slop-bento-5">
+            <div class="wd-feature-stage" data-wd-feature="smart"></div>
+            <div class="slop-row-between"><h3 class="slop-h3" data-wd-feature-name>Smartwatch</h3><span class="slop-badge slop-badge-ai">AI</span></div>
+            <p class="slop-muted" style="margin:0">Heart rate, steps, weather and the time — all on one wrist, as one of many wrists.</p>
+          </article>
+          <article class="slop-card slop-bento-4">
+            <div class="wd-feature-stage" data-wd-feature="pocketPhoto"></div>
+            <div class="slop-row-between"><h3 class="slop-h3" data-wd-feature-name>Pocket watch</h3><span class="slop-badge slop-badge-amber">WebP</span></div>
+            <p class="slop-muted" style="margin:0">Heritage perspective, cloud-native movement. The chain is purely ornamental.</p>
+          </article>
+          <article class="slop-card slop-bento-4">
+            <div class="wd-feature-stage" data-wd-feature="nixie"></div>
+            <div class="slop-row-between"><h3 class="slop-h3" data-wd-feature-name>Nixie</h3><span class="slop-badge slop-badge-pink">170 V</span></div>
+            <p class="slop-muted" style="margin:0">Vacuum-tube warmth for teams who like their time with a gentle orange glow.</p>
+          </article>
+          <article class="slop-card slop-bento-4">
+            <div class="wd-feature-stage" data-wd-feature="word"></div>
+            <div class="slop-row-between"><h3 class="slop-h3" data-wd-feature-name>Word clock</h3><span class="slop-badge slop-badge-ai">NLP</span></div>
+            <p class="slop-muted" style="margin:0">Natural-language time, for stakeholders who prefer the narrative.</p>
+          </article>
+          <article class="slop-card slop-bento-6">
+            <div class="wd-feature-stage is-photo" data-wd-feature="tower"></div>
+            <div class="slop-row-between"><h3 class="slop-h3" data-wd-feature-name>Clock tower</h3><span class="slop-badge slop-badge-emerald">Municipal</span></div>
+            <p class="slop-muted" style="margin:0">A civic-scale perspective, visible from the whole neighbourhood.</p>
+          </article>
+          <article class="slop-card slop-bento-6">
+            <div class="wd-feature-stage is-photo" data-wd-feature="sundialPhoto"></div>
+            <div class="slop-row-between"><h3 class="slop-h3" data-wd-feature-name>Sundial</h3><span class="slop-badge slop-badge-amber">Solar</span></div>
+            <p class="slop-muted" style="margin:0">Zero-config, solar-powered and weather-aware. Counts only the sunny hours.</p>
+          </article>
+          <article class="slop-card slop-bento-12">
+            <div class="slop-row-between slop-mb-2">
+              <div><h3 class="slop-h3" style="margin:0">…and <span data-wd-bind="fleet">1,440</span> more</h3><p class="slop-muted" style="margin:.25rem 0 0">Kitchen clocks, epoch counters, hourglasses, candles and watches with eight hands.</p></div>
+              <a class="slop-btn slop-btn-ghost" href="#dashboard">Browse every watch →</a>
+            </div>
+            <div class="wd-strip" id="wd-strip"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== HOW IT WORKS ============================== -->
+    <section class="slop-section-sm" id="how">
+      <div class="slop-container">
+        <div class="slop-center" style="max-width:40rem">
+          <h2 class="slop-h2">Up and running in <span class="slop-serif-emphasis slop-text-gradient-hot">three</span> steps</h2>
+        </div>
+        <div class="slop-grid-3 slop-mt-3">
+          <div class="slop-card slop-border-l-indigo"><div class="wd-step-num">Step 01</div><h3 class="slop-h3">Open watch-dashboard</h3><p class="slop-muted">No installs, no onboarding call. Your watches are already live.</p></div>
+          <div class="slop-card slop-border-l-pink"><div class="wd-step-num">Step 02</div><h3 class="slop-h3">Look at the watches</h3><p class="slop-muted">Start with one. Then another. Then, honestly, all of them.</p></div>
+          <div class="slop-card slop-border-l-amber"><div class="wd-step-num">Step 03</div><h3 class="slop-h3">Understand the time, comprehensively</h3><p class="slop-muted">Enjoy a really comprehensive understanding of the time.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== THE DASHBOARD ============================== -->
+    <section class="slop-section" id="dashboard">
+      <div class="slop-container wd-wide">
+        <div class="slop-center" style="max-width:48rem">
+          <span class="slop-pill"><span class="slop-dot slop-dot-green"></span> Live product — not a screenshot</span>
+          <h2 class="slop-h2">Your watches. <span class="slop-serif-emphasis slop-text-gradient-hot">All</span> of them.</h2>
+          <p class="slop-lead">Search, filter and sort <span data-wd-bind="fleet">1,440</span> live watches across every perspective. Click any watch for its full spec sheet.</p>
+        </div>
+        <div class="wd-app slop-mt-3">
+          <div class="wd-app-bar">
+            <span class="slop-traffic-lights" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="wd-app-title">watch-dashboard.app / overview — <span data-wd-bind="fleet">1,440</span> watches</span>
+            <span class="slop-status"><span class="slop-dot slop-dot-green"></span> Live</span>
+          </div>
+          <aside class="wd-side" aria-label="Watch categories">
+            <div class="wd-side-label">Fleet</div>
+            <div id="wd-cats"></div>
+            <div class="wd-side-foot"><span class="slop-dot slop-dot-green" style="width:.45rem;height:.45rem"></span>&nbsp; All systems operational<br />Perspective Engine™ v14.2</div>
+          </aside>
+          <div class="wd-main">
+            <div class="wd-kpis">
+              <div class="wd-kpi"><div class="wd-kpi-label">Watches online</div><div class="wd-kpi-value" data-wd-bind="online">1,440 / 1,440</div><div class="wd-kpi-delta">100% operational</div></div>
+              <div class="wd-kpi"><div class="wd-kpi-label">Hands in motion</div><div class="wd-kpi-value" data-wd-bind="hands">3,000</div><div class="wd-kpi-delta">↑ 9% QoQ</div></div>
+              <div class="wd-kpi"><div class="wd-kpi-label">Average confidence</div><div class="wd-kpi-value" data-wd-bind="conf">98.0%</div><div class="wd-kpi-delta">↑ 0.2 pts</div></div>
+              <div class="wd-kpi"><div class="wd-kpi-label">Perspectives available</div><div class="wd-kpi-value" data-wd-bind="fleet">1,440</div><div class="wd-kpi-delta">One per watch</div></div>
+            </div>
+            <div class="wd-chips" id="wd-chips" role="group" aria-label="Watch categories"></div>
+            <div class="wd-toolbar">
+              <label class="wd-search"><span aria-hidden="true">🔍</span><input id="wd-search" type="search" autocomplete="off" aria-label="Search watches" placeholder="Search watches…" /></label>
+              <select id="wd-sort" class="wd-select" aria-label="Sort watches">
+                <option value="recommended">Sort: Recommended</option>
+                <option value="hands">Sort: Most hands</option>
+                <option value="newest">Sort: Newest</option>
+                <option value="confidence">Sort: Highest confidence</option>
+                <option value="name">Sort: Name (A–Z)</option>
+              </select>
+              <button id="wd-dense" class="wd-tool" type="button" aria-pressed="false">▦ Dense mode</button>
+              <button id="wd-pause" class="wd-tool" type="button" aria-pressed="false">⏸ Pause all watches</button>
+              <span class="wd-switch-wrap">
+                <button id="wd-continuous" class="slop-switch" type="button" role="switch" aria-checked="false" aria-labelledby="wd-continuous-label"><span class="slop-switch-thumb"></span></button>
+                <span id="wd-continuous-label">∞ Continuous Watch Delivery™</span>
+              </span>
+            </div>
+            <div class="wd-status-line" id="wd-status-line" aria-live="polite"></div>
+            <div class="wd-grid" id="wd-grid"></div>
+            <div id="wd-sentinel" aria-hidden="true"></div>
+            <div class="wd-more-wrap">
+              <button id="wd-more" class="slop-btn slop-btn-primary" type="button">Load 24 more watches →</button>
+              <div class="wd-more-note" id="wd-more-note"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== AI ============================== -->
+    <section class="slop-section" id="ask">
+      <div class="slop-container slop-center">
+        <span class="slop-pill slop-pill-shimmer">🤖 New: AI-powered watch recommendations</span>
+        <h2 class="slop-h2">Not sure which watch to look at? <span class="slop-serif-emphasis slop-text-gradient-hot">Ask</span> AI.</h2>
+        <p class="slop-lead">Our assistant has read every spec sheet of every watch, so you don’t have to.</p>
+        <div class="wd-ask">
+          <form class="slop-ai-bar" id="wd-ask-form">
+            <span aria-hidden="true">✨</span>
+            <input id="wd-ask-input" type="text" autocomplete="off" aria-label="Ask the watch assistant" placeholder="Ask anything about the time…" />
+            <button class="slop-btn slop-btn-primary slop-btn-sm" type="submit">Ask ✨</button>
+          </form>
+          <div class="wd-ask-chips">
+            <button class="slop-badge" type="button" data-ask="What time is it?">What time is it?</button>
+            <button class="slop-badge" type="button" data-ask="Which watch should I look at?">Which watch should I look at?</button>
+            <button class="slop-badge" type="button" data-ask="Are the watches accurate?">Are the watches accurate?</button>
+            <button class="slop-badge" type="button" data-ask="Can I just use one watch?">Can I just use one watch?</button>
+            <button class="slop-badge" type="button" data-ask="How many watches do you have?">How many watches do you have?</button>
+          </div>
+          <div class="wd-ask-out" id="wd-ask-out" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== GROWTH ============================== -->
+    <section class="slop-section" id="growth">
+      <div class="slop-container">
+        <div class="slop-center" style="max-width:46rem">
+          <span class="slop-pill">📈 Metrics that matter</span>
+          <h2 class="slop-h2">Watches under management: <span class="slop-serif-emphasis slop-text-gradient">up</span> and to the right</h2>
+          <p class="slop-lead">Every quarter, more watches. We’re just getting started.</p>
+        </div>
+        <div class="slop-bento slop-mt-3">
+          <div class="slop-card slop-bento-8 wd-chart-card">
+            <h3 class="slop-h3" style="margin:0">Watches under management</h3>
+            <p class="slop-muted" style="margin:.2rem 0 0">Total live watches at the end of each quarter · Q4 ’26 to date</p>
+            <div class="wd-chart" id="wd-chart" tabindex="0" role="group" aria-roledescription="chart"></div>
+            <details class="wd-table-toggle">
+              <summary>View as table</summary>
+              <table class="wd-table" id="wd-chart-table">
+                <caption class="wd-visually-hidden">Watches under management by quarter</caption>
+                <thead><tr><th scope="col">Quarter</th><th scope="col" class="num">Watches</th><th scope="col">Note</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </details>
+          </div>
+          <div class="slop-bento-4 slop-stack">
+            <div class="slop-card"><div class="wd-kpi-label">Net watch retention</div><div class="wd-kpi-value">141%</div><div class="wd-kpi-delta">↑ 12 pts vs Q3</div></div>
+            <div class="slop-card"><div class="wd-kpi-label">Watch churn</div><div class="wd-kpi-value">0.0%</div><div class="wd-kpi-delta" style="color:var(--slop-text-muted)">We have never removed a watch</div></div>
+            <div class="slop-card"><div class="wd-kpi-label">Watches added this quarter</div><div class="wd-kpi-value" data-wd-bind="added">509</div><div class="wd-kpi-delta">↑ 64% vs Q3</div></div>
+            <div class="slop-card"><div class="wd-kpi-label">Time to first watch</div><div class="wd-kpi-value">0.3 s</div><div class="wd-kpi-delta">↓ 0.1 s vs Q3</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== COMPARE ============================== -->
+    <section class="slop-section" id="compare">
+      <div class="slop-container">
+        <div class="slop-center" style="max-width:44rem">
+          <h2 class="slop-h2">How we <span class="slop-serif-emphasis slop-text-gradient-hot">compare</span></h2>
+          <p class="slop-lead">We looked at every alternative so you don’t have to.</p>
+        </div>
+        <div class="wd-compare-wrap slop-mt-3">
+          <table class="wd-compare">
+            <thead><tr><th scope="col">Capability</th><th scope="col" class="is-us">⌚ watch-dashboard</th><th scope="col">A single watch</th><th scope="col">Your phone</th><th scope="col">Asking someone</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Watches</th><td class="is-us"><span data-wd-bind="fleet">1,440</span>+</td><td>1</td><td>1 (technically)</td><td>0</td></tr>
+              <tr><th scope="row">Perspectives on the time</th><td class="is-us">Unlimited</td><td>1</td><td>1</td><td>1 (theirs)</td></tr>
+              <tr><th scope="row">Hands in motion</th><td class="is-us"><span data-wd-bind="hands">3,000</span></td><td>3</td><td>0</td><td>2 (theirs)</td></tr>
+              <tr><th scope="row">Live second hands</th><td class="is-us"><span class="wd-yes">✓</span></td><td>Sometimes</td><td><span class="wd-no">✗</span></td><td><span class="wd-no">✗</span></td></tr>
+              <tr><th scope="row">Comprehensive understanding of the time</th><td class="is-us"><span class="wd-yes">✓</span></td><td><span class="wd-no">✗</span></td><td><span class="wd-no">✗</span></td><td><span class="wd-no">✗</span></td></tr>
+              <tr><th scope="row">AI watch recommendations</th><td class="is-us"><span class="wd-yes">✓</span></td><td><span class="wd-no">✗</span></td><td><span class="wd-no">✗</span></td><td><span class="wd-no">✗</span></td></tr>
+              <tr><th scope="row">SOC 2 Type II</th><td class="is-us"><span class="wd-yes">✓</span></td><td><span class="wd-no">✗</span></td><td><span class="wd-no">✗</span></td><td><span class="wd-no">✗</span></td></tr>
+              <tr><th scope="row">Requires small talk</th><td class="is-us"><span class="wd-no">✗</span></td><td><span class="wd-no">✗</span></td><td><span class="wd-no">✗</span></td><td><span class="wd-yes">✓</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== TESTIMONIALS ============================== -->
+    <section class="slop-section" id="testimonials">
+      <div class="slop-container">
+        <div class="slop-center" style="max-width:44rem">
+          <h2 class="slop-h2">Loved by people who <span class="slop-serif-emphasis slop-text-gradient">look</span> at watches</h2>
+        </div>
+        <div class="slop-grid-3 slop-mt-3">
+          <article class="slop-card slop-testimonial slop-border-l-purple"><div><div class="slop-row-between slop-mb-1"><span class="slop-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="slop-badge slop-badge-emerald">✓ Verified watcher</span></div><p class="slop-quote">“Before watch-dashboard I had one watch and, honestly, a very narrow perspective on the time. Now I have <span data-wd-bind="fleet">1,440</span>. I don’t think I could ever go back.”</p></div><div class="slop-author"><div class="slop-avatar" style="background:linear-gradient(135deg,#6366f1,#a855f7)">SC</div><div><div class="slop-author-name">Dr. Sarah Chen</div><div class="slop-author-role">VP of Product at NexusAI</div></div></div></article>
+          <article class="slop-card slop-testimonial slop-border-l-cyan"><div><div class="slop-row-between slop-mb-1"><span class="slop-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="slop-badge slop-badge-emerald">✓ Verified watcher</span></div><p class="slop-quote">“I look at about forty watches before every board meeting. It has completely changed how I think about the time.”</p></div><div class="slop-author"><div class="slop-avatar" style="background:linear-gradient(135deg,#ec4899,#8b5cf6)">MV</div><div><div class="slop-author-name">Marcus Vance</div><div class="slop-author-role">Founder &amp; CEO at ApexFlow</div></div></div></article>
+          <article class="slop-card slop-testimonial slop-border-l-emerald"><div><div class="slop-row-between slop-mb-1"><span class="slop-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="slop-badge slop-badge-emerald">✓ Verified watcher</span></div><p class="slop-quote">“It’s not just a dashboard — it’s a comprehensive understanding of the time, delivered at scale.”</p></div><div class="slop-author"><div class="slop-avatar" style="background:linear-gradient(135deg,#06b6d4,#10b981)">ER</div><div><div class="slop-author-name">Elena Rostova</div><div class="slop-author-role">Head of Growth at QuantumScale</div></div></div></article>
+          <article class="slop-card slop-testimonial slop-border-l-amber"><div><div class="slop-row-between slop-mb-1"><span class="slop-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="slop-badge slop-badge-emerald">✓ Verified watcher</span></div><p class="slop-quote">“We rolled watch-dashboard out to the whole org. Everyone has their own perspective on the time now, and alignment has never been higher.”</p></div><div class="slop-author"><div class="slop-avatar" style="background:linear-gradient(135deg,#f59e0b,#ec4899)">AR</div><div><div class="slop-author-name">Alex Rivera</div><div class="slop-author-role">VP of Operations at OrbitLabs</div></div></div></article>
+          <article class="slop-card slop-testimonial slop-border-l-pink"><div><div class="slop-row-between slop-mb-1"><span class="slop-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="slop-badge slop-badge-emerald">✓ Verified watcher</span></div><p class="slop-quote">“We evaluated eleven time solutions. watch-dashboard was the only one with more than one watch.”</p></div><div class="slop-author"><div class="slop-avatar" style="background:linear-gradient(135deg,#3b82f6,#06b6d4)">LT</div><div><div class="slop-author-name">Liam Thorne</div><div class="slop-author-role">CTO at VeloSynapse</div></div></div></article>
+          <article class="slop-card slop-testimonial slop-border-l-indigo"><div><div class="slop-row-between slop-mb-1"><span class="slop-stars" aria-label="5 out of 5 stars">★★★★★</span><span class="slop-badge slop-badge-emerald">✓ Verified watcher</span></div><p class="slop-quote">“My team used to ask me what time it was. Now I just send them the link.”</p></div><div class="slop-author"><div class="slop-avatar" style="background:linear-gradient(135deg,#8b5cf6,#06b6d4)">PP</div><div><div class="slop-author-name">Priya Patel</div><div class="slop-author-role">Director of Strategy at AetherCloud</div></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PRICING ============================== -->
+    <section class="slop-section" id="pricing">
+      <div class="slop-container">
+        <div class="slop-center" style="max-width:44rem">
+          <h2 class="slop-h2">Simple, <span class="slop-serif-emphasis slop-text-gradient-hot">watch-based</span> pricing</h2>
+          <p class="slop-lead">Start free. Scale to as many watches as your perspective requires.</p>
+          <div class="slop-row-center">
+            <span class="slop-muted">Monthly</span>
+            <button class="slop-switch" type="button" role="switch" aria-checked="false" aria-label="Bill annually" data-slop-billing-toggle><span class="slop-switch-thumb"></span></button>
+            <span class="slop-muted">Annually · 2 bonus watches 🎁</span>
+          </div>
+        </div>
+        <div class="slop-grid-3 slop-mt-4">
+          <div class="slop-card slop-pricing-card">
+            <div>
+              <h3 class="slop-h3">Personal</h3>
+              <p class="slop-muted">For individuals curious about the time.</p>
+              <div class="slop-price" data-price-monthly="$0" data-price-yearly="$0">$0 <span>/mo</span></div>
+              <ul class="slop-feature-list"><li>✅ Up to 12 watches</li><li>✅ 1 perspective per watch</li><li>✅ Hour &amp; minute hands</li><li>✅ Community support</li></ul>
+            </div>
+            <a class="slop-btn slop-btn-ghost slop-w-full" href="#dashboard">Start watching</a>
+          </div>
+          <div class="slop-card slop-pricing-card slop-pricing-popular">
+            <span class="slop-badge slop-badge-popular slop-pricing-popular-tag">🔥 Most popular</span>
+            <div>
+              <h3 class="slop-h3">Pro</h3>
+              <p class="slop-muted">For teams that need to see the time from every angle.</p>
+              <div class="slop-price" data-price-monthly="$29" data-price-yearly="$24">$29 <span>/mo</span></div>
+              <ul class="slop-feature-list"><li>✅ Up to 500 watches</li><li>✅ Unlimited perspectives</li><li>✅ Second hands included</li><li>✅ Watchlists &amp; alerts</li><li>✅ AI watch recommendations</li><li>✅ Priority ticking</li></ul>
+            </div>
+            <a class="slop-btn slop-btn-primary slop-w-full" href="#dashboard">Start 14-day free trial ✨</a>
+          </div>
+          <div class="slop-card slop-pricing-card">
+            <div>
+              <h3 class="slop-h3">Enterprise</h3>
+              <p class="slop-muted">For organisations that take time seriously.</p>
+              <div class="slop-price">Custom</div>
+              <ul class="slop-feature-list"><li>✅ Unlimited watches</li><li>✅ Dedicated Watch Success Manager</li><li>✅ Custom hand counts</li><li>✅ SSO, SCIM &amp; audit logs of every tick</li><li>✅ On-prem watches</li><li>✅ 99.999% tick SLA</li></ul>
+            </div>
+            <a class="slop-btn slop-btn-ghost slop-w-full" href="#faq">Talk to sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CHANGELOG ============================== -->
+    <section class="slop-section" id="changelog">
+      <div class="slop-container" style="max-width:56rem">
+        <div class="slop-center">
+          <h2 class="slop-h2">Shipping <span class="slop-serif-emphasis slop-text-gradient">watches</span>, every sprint</h2>
+          <p class="slop-lead">A selection of recent releases from our watch platform team.</p>
+        </div>
+        <div class="slop-terminal slop-card-beam slop-mt-3">
+          <div class="slop-terminal-header">
+            <span class="slop-traffic-lights" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>~/watch-dashboard — changelog</span>
+            <button class="slop-btn slop-btn-ghost slop-btn-sm" type="button" data-slop-copy="#wd-changelog-text">Copy</button>
+          </div>
+<pre class="slop-code wd-changelog" id="wd-changelog-text"><span class="p">$</span> watch-dashboard changelog --since "last quarter"
+
+<span class="v">v14.2.0</span>   Added 24 watches. Watch density up 9%.
+<span class="v">v14.1.2</span>   Hourglasses are now refilled automatically.
+<span class="v">v14.1.0</span>   Added 12 watches. Watches now load 31% more watches.
+<span class="v">v14.0.0</span>   BREAKING: All watches now have hands.*
+<span class="v">v13.9.2</span>   Fixed an issue where some watches were not watches.
+<span class="v">v13.9.0</span>   Introduced the Perspective Engine™ (beta).
+<span class="v">v13.8.1</span>   The cuckoo now has a bird.
+<span class="v">v13.8.0</span>   Added 9 watches. Added a watch to the watches page.
+<span class="v">v13.7.0</span>   Watches are now available in dark mode.
+
+          * Except digital watches, sundials, hourglasses, candles
+            and Pure Time™, by design.</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section class="slop-section" id="faq">
+      <div class="slop-container">
+        <div class="slop-center" style="max-width:40rem">
+          <h2 class="slop-h2">Frequently asked <span class="slop-serif-emphasis slop-text-gradient-hot">questions</span></h2>
+        </div>
+        <div class="wd-faq slop-mt-3">
+          <details class="slop-card"><summary>How many watches do you have?</summary><p>A lot. At the time of writing, <span data-wd-bind="fleet">1,440</span> — and our watch platform team ships new watches every sprint, so by the time you finish reading this, probably more.</p></details>
+          <details class="slop-card"><summary>Which watch should I look at?</summary><p>All of them. Each watch offers its own unique perspective on the time; together they give you a really comprehensive understanding of the time. Short on time? <a href="#ask">Ask our AI</a> to recommend a watch.</p></details>
+          <details class="slop-card"><summary>Can I just use one watch?</summary><p>You can, but we don’t recommend it. Teams that look at fewer than ten watches report a significantly narrower understanding of the time.</p></details>
+          <details class="slop-card"><summary>Do I need to wind the watches?</summary><p>No. Every watch is cloud-native and self-winding. We handle winding, batteries, sand top-ups and candle replacement across the entire fleet.</p></details>
+          <details class="slop-card"><summary>Is watch-dashboard secure?</summary><p>Every watch is SOC 2 Type II compliant and ISO 8601 certified. Your perspective never leaves your perspective.</p></details>
+          <details class="slop-card"><summary>Why is one of the watches a candle?</summary><p>Some perspectives are best understood by candlelight.</p></details>
+          <details class="slop-card"><summary>What time is it?</summary><p>Great question! Please consult any of our <span data-wd-bind="fleet">1,440</span> watches.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CTA ============================== -->
+    <section class="slop-section">
+      <div class="slop-container">
+        <div class="slop-card slop-card-beam slop-center" style="padding:3.5rem 1.5rem">
+          <h2 class="slop-h2">Ready to see <span class="slop-serif-emphasis slop-text-gradient-hot">more</span> of the time?</h2>
+          <p class="slop-lead">Join 50,000+ teams already looking at watches. Your first <span data-wd-bind="fleet">1,440</span> are on us.</p>
+          <div class="slop-row-center">
+            <a class="slop-btn slop-btn-primary slop-btn-lg" href="#dashboard">✨ Get started — it’s free</a>
+            <a class="slop-btn slop-btn-rainbow slop-btn-lg" href="#ask">Book a watch demo</a>
+          </div>
+          <p class="slop-muted slop-mt-2" style="margin-bottom:0">No watch required. Cancel anytime.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wd-footer slop-content-layer">
+    <div class="slop-container">
+      <div class="wd-footer-grid">
+        <div>
+          <a class="slop-brand" href="#top">⌚ watch-dashboard</a>
+          <p class="slop-muted" style="max-width:20rem">So many watches. Every perspective. One really comprehensive understanding of the time.</p>
+          <span class="slop-status"><span class="slop-dot slop-dot-green"></span> All systems operational</span>
+        </div>
+        <div><h4>Product</h4><ul><li><a href="#dashboard">Watches</a></li><li><a href="#dashboard">More watches</a></li><li><a href="#dashboard">Even more watches</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#changelog">Changelog</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="#top">About</a></li><li><a href="#top">Careers — we’re hiring watch engineers</a></li><li><a href="#top">Blog</a></li><li><a href="#top">Press kit</a></li></ul></div>
+        <div><h4>Resources</h4><ul><li><a href="#top">Docs</a></li><li><a href="#top">API · GET /v1/watches</a></li><li><a href="#top">Status</a></li><li><a href="#top">Community</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="#top">Privacy</a></li><li><a href="#top">Terms</a></li><li><a href="#top">Watch policy</a></li><li><a href="#top">Cookies</a></li></ul></div>
+      </div>
+      <div class="wd-footer-bottom">
+        <span>© 2026 watch-dashboard, Inc. All watches reserved.</span>
+        <span>Made with ⌚ and <span data-wd-bind="fleet">1,440</span> perspectives.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================== OVERLAYS ============================== -->
+  <dialog id="wd-inspector" class="wd-dialog" aria-labelledby="wd-insp-name">
+    <button id="wd-insp-close" class="wd-insp-close" type="button" aria-label="Close watch details">✕</button>
+    <div class="wd-insp">
+      <div class="wd-insp-visual"></div>
+      <div class="wd-insp-body">
+        <div class="slop-row" id="wd-insp-badges"></div>
+        <h2 class="slop-h2" id="wd-insp-name" style="margin:.75rem 0 .25rem">Watch</h2>
+        <div class="wd-code" id="wd-insp-code"></div>
+        <p class="slop-muted" id="wd-insp-blurb"></p>
+        <div class="wd-spark">
+          <div><div class="wd-spark-label">Ticks per second · last 24 h</div><div class="wd-spark-value"><span id="wd-insp-spark-value">1.00</span> avg</div></div>
+          <svg viewBox="0 0 200 38" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="19" x2="200" y2="19" stroke="#c084fc" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+        </div>
+        <dl class="wd-insp-specs" id="wd-insp-specs"></dl>
+        <div class="wd-insp-actions">
+          <button id="wd-insp-star" class="slop-btn slop-btn-primary slop-btn-sm" type="button" aria-pressed="false">☆ Add to watchlist</button>
+          <button id="wd-insp-next" class="slop-btn slop-btn-ghost slop-btn-sm" type="button">Next watch →</button>
+          <button id="wd-insp-copy" class="slop-btn slop-btn-ghost slop-btn-sm" type="button">🔗 Share this perspective</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="wd-toasts" id="wd-toasts"></div>
+  <div id="wd-pause-banner" class="wd-pause-banner wd-hidden" role="status">⏸ All <span data-wd-bind="fleet">1,440</span> watches paused</div>
+  <div class="wd-cookie wd-hidden" id="wd-cookie" role="region" aria-label="Cookie preferences">
+    <p>🍪 We use cookies to remember which watches you’ve looked at, so we can show you more watches.</p>
+    <div class="slop-row">
+      <button class="slop-btn slop-btn-primary slop-btn-sm" type="button" data-cookie="all">Accept all watches</button>
+      <button class="slop-btn slop-btn-ghost slop-btn-sm" type="button" data-cookie="essential">Essential watches only</button>
+    </div>
+  </div>
+
+  <script src="watch-dashboard-assets/js/slopstrap.js"></script>
+  <script src="watch-dashboard-assets/js/watch-core.js"></script>
+  <script src="watch-dashboard-assets/js/watch-kinds-analog.js"></script>
+  <script src="watch-dashboard-assets/js/watch-kinds-digital.js"></script>
+  <script src="watch-dashboard-assets/js/watch-kinds-photo.js"></script>
+  <script src="watch-dashboard-assets/js/watch-ui.js"></script>
+</body>
+</html>
